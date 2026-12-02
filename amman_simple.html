@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدينة عمّان</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f4f7;
+      color: #222;
+      text-align: center;
+      margin: 0;
+      padding: 30px;
+    }
+    h1 { color: #24527a; }
+    .card {
+      background: white;
+      max-width: 600px;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    button {
+      padding: 10px 18px;
+      background: #24527a;
+      color: white;
+      border: 0;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>أهلاً بك في مدينة عمّان</h1>
+
+  <div class="card">
+    <h2>عن عمّان</h2>
+    <p>عمّان هي عاصمة المملكة الأردنية الهاشمية، وتتميز بتاريخها العريق وأماكنها الجميلة.</p>
+    <p>من أشهر معالمها: المدرج الروماني وجبل القلعة.</p>
+    <button onclick="showMessage()">اضغط هنا</button>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent = "أهلاً وسهلاً بك في عمّان!";
+    }
+  </script>
+</body>
+</html>
